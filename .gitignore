@@ -1,0 +1,22 @@
+# Visual Studio Code
+.vscode/
+.history/
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+output/
+# Environment
+.env
+.venv
+env/
+venv/
